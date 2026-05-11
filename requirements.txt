@@ -1,0 +1,20 @@
+vitaldb
+dill
+tqdm
+statsmodels
+python-dotenv
+numpy
+matplotlib
+scipy
+openpyxl
+seaborn
+
+neptune == 1.4.1
+neptune-pytorch == 1.0.1
+
+--find-links https://download.pytorch.org/whl/torch
+torch == 2.0.1+cu118
+--find-links https://download.pytorch.org/whl/torchaudio
+torchaudio == 2.0.2+cu118
+--find-links https://download.pytorch.org/whl/torchvision
+torchvision == 0.15.2+cu118
