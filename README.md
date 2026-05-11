@@ -209,7 +209,7 @@ steps in the script to run. The steps are:
 
 ---
 
-### Student created code
+### Newly created code
 
 * ```EDA.py```: Contains classes and functions for exploratory data analysis.
 <br/><br/>
